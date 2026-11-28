@@ -1,6 +1,6 @@
 cask "jfsconnect" do
-  version "0.13"
-  sha256 "8bd7f2fd2386a0f9fe4b3ccd2f36de6ba0d3bd648606e60637ddd81c47b17579"
+  version "0.13.1"
+  sha256 "d25c025d40e528f1ec44d6df7f351cdb73f4e246e6cfeb99941837f477e20237"
 
   url "https://github.com/johnny-jfs812/JFSconnect/releases/download/v#{version}/JFSconnect-v#{version}-macOS-arm64.zip"
   name "JFSconnect"
